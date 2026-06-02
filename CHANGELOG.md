@@ -7,14 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.3] - 2026-06-02
+
+### Changed
+
+#### Dependency Updates
+
+- Bumped `Microsoft.Extensions.DependencyInjection.Abstractions` from `10.0.6` to `10.0.8`
+- Bumped `Microsoft.Extensions.DependencyInjection` from `10.0.6` to `10.0.8`
+- Bumped `Microsoft.Extensions.Logging.Abstractions` from `10.0.6` to `10.0.8`
+- Bumped `MailKit` from `4.16.0` to `4.17.0`
+- Bumped `MimeKit` from `4.16.0` to `4.17.0`
+- Bumped `Scriban` from `7.1.0` to `7.2.3`
+- Bumped `Microsoft.AspNetCore.SignalR.Core` from `1.2.9` to `1.2.10`
+- Bumped `Microsoft.NET.Test.Sdk` from `18.4.0` to `18.6.0` (tests)
+- Bumped `coverlet.collector` from `10.0.0` to `10.0.1` (tests)
+- Bumped `Microsoft.SourceLink.GitHub` from `10.0.202` to `10.0.300`
+
 ## [1.2.2] - 2026-04-18
 
 ### Fixed
 
 #### `Clywell.Core.Notifications.Smtp`
+
 - Fixed CS8604 compiler error: `SmtpNotificationChannel` now passes `_options.Password ?? string.Empty` to `AuthenticateAsync`, resolving the nullable reference type mismatch
 
 ### Changed
+
 - Packages updated
 
 ## [1.2.1] - 2026-03-29
@@ -22,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 #### `Clywell.Core.Notifications.Renderer.Scriban`
+
 - Bumped `Scriban` from `7.0.3` to `7.0.6`
 
 ## [1.2.0] - 2026-03-27
@@ -29,9 +49,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 #### `Clywell.Core.Notifications.Renderer.Scriban`
+
 - Bumped `Scriban` from `6.6.0` to `7.0.3`
 
 #### `Clywell.Core.Notifications.SignalR`
+
 - Added explicit `Newtonsoft.Json` `13.0.4` dependency to mitigate a known security vulnerability in the transitive dependency chain from `Microsoft.AspNetCore.SignalR.Core`
 
 ## [1.1.0] - 2026-03-21
@@ -179,7 +201,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Notification payload shape: `{ id, subject, body, priority, metadata, sentAt }`
 - `ServiceCollectionExtensions.AddNotificationsSse` — registers SSE channel and `ISseConnectionManager` as singleton
 
-[Unreleased]: https://github.com/clywell/clywell-notifications/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/clywell/clywell-notifications/compare/v1.2.3...HEAD
+[1.2.3]: https://github.com/clywell/clywell-notifications/compare/v1.2.2...v1.2.3
+[1.2.2]: https://github.com/clywell/clywell-notifications/compare/v1.2.1...v1.2.2
+[1.2.1]: https://github.com/clywell/clywell-notifications/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/clywell/clywell-notifications/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/clywell/clywell-notifications/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/clywell/clywell-notifications/compare/v1.0.0...v1.0.1
